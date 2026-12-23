@@ -1,1 +1,2 @@
-# Femora
+# Femora V0.2
+Upload all files to the same GitHub Pages repository and path as V0.1 to retain browser-local data. Export a backup first. Open in Safari and add to Home Screen. Existing records are migrated in place; older records remain local until explicitly queued. See shortcut-guide.html for manual iOS Shortcut setup. Water stored in mL, weight in lb; display units are configurable. Sync is one-way, one sample per launch, and manually verified. No automatic duplicate detection in Apple Health; retries can duplicate samples. Background notifications and native HealthKit remain unimplemented. No cloud storage or app-level encryption. Backup export only. Physical iPhone testing required.
